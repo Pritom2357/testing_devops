@@ -102,6 +102,10 @@ docs/        Design notes: how this could be split into microservices
 .github/     Test and deploy steps
 ```
 
+## Team
+
+The server was built with [Epshita Jahan](https://github.com/laurefindele-o-catto) and [Khandoker Md Tanjinul Islam](https://github.com/Lucius-40) for BUET CSE Fest 2026 ([team repo](https://github.com/Short-Potatoes/frostbite_warehouse)). This version adds the web page and the automatic deployment.
+
 ## Limits
 
 - The capacity check sends a whole order down the largest route. It does not split one order over several routes, so it can say no to a day that a smarter plan could manage.
